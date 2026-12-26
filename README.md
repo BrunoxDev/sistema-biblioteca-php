@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **PHP** · Nível: **Básico/Intermediário**
 
 ## O que é
@@ -16,10 +16,14 @@ php -S localhost:8000
 ```
 Requer PHP 8+ com extensão `pdo_sqlite`.
 
-## O que este projeto demonstra
-- PDO com prepared statements (proteção contra SQL injection)
-- CRUD completo e formulários HTML
-- Escape de saída com `htmlspecialchars`
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- CRUD completo em PHP com SQLite
+- PDO e prepared statements contra SQL injection
+- Formulários e páginas dinâmicas
